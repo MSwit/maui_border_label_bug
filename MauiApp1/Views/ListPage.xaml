@@ -2,9 +2,9 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiApp1.Views.ListPage"
-             Title="Bug Report List">
+             Title="Bug Report">
 
-    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="10" RowSpacing="10">
+    <Grid RowDefinitions="Auto,Auto,*" Padding="10" RowSpacing="10">
 
         <Label
             Grid.Row="0"
@@ -48,11 +48,6 @@
                 </DataTemplate>
             </CollectionView.ItemTemplate>
         </CollectionView>
-        <Button
-            Grid.Row="3"
-            Text="Back"
-            Clicked="OnBackClicked"
-            HorizontalOptions="Fill" />
     </Grid>
 
 </ContentPage>
