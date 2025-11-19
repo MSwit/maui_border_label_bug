@@ -34,18 +34,13 @@ public class ListPageViewModel : INotifyPropertyChanged
         GenerateItems();
     }
 
-    private void GenerateItems()
+    public void GenerateItems()
     {
         Items.Clear();
         for (int i = 1; i <= 20; i++)
         {
             Items.Add(new BugReportVM());
         }
-    }
-
-    public async Task VisitSubPage()
-    {
-        await Shell.Current.GoToAsync("subpage");
     }
 
     void OnPropertyChanged(string propertyName)

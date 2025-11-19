@@ -20,9 +20,9 @@ public partial class ListPage : ContentPage
         _viewModel.OnPageAppearing();
     }
 
-    private async void OnVisitSubPageClicked(object sender, EventArgs e)
+    private void RecreateContent(object sender, EventArgs e)
     {
-        await _viewModel.VisitSubPage();
+        _viewModel.GenerateItems();
     }
 
     private async void OnBackClicked(object sender, EventArgs e)
