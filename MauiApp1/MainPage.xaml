@@ -35,6 +35,12 @@
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
 
+            <Button 
+                Text="Open Bug Report List"
+                SemanticProperties.Hint="Opens the bug report list page"
+                Clicked="OnOpenBugReportClicked"
+                HorizontalOptions="Center" />
+
         </VerticalStackLayout>
     </ScrollView>
  

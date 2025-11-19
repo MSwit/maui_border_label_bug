@@ -20,4 +20,9 @@ public partial class MainPage : ContentPage
 
         SemanticScreenReader.Announce(CounterBtn.Text);
     }
+
+    private async void OnOpenBugReportClicked(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("listpage");
+    }
 }

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Views.ListPage"
+             Title="Bug Report List">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="10" RowSpacing="10">
+
+        <Label
+            Grid.Row="0"
+            Text="Bug Report - missing label"
+            FontSize="24"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <CollectionView
+            Grid.Row="1"
+            x:Name="ItemsCollectionView"
+            ItemsSource="{Binding Items}"
+            SelectionMode="None">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout>
+                        <Border
+                            Padding="10"
+                            BackgroundColor="Black">
+                            <Label
+                                Text="Broken"
+                                TextColor="Black"
+                                FontSize="20"
+                                BackgroundColor="{Binding BackgroundColor}"/>
+                        </Border>
+                        <Border
+                            Padding="10"
+                            BackgroundColor="Brown">
+                            <Label
+                                Text="Working"
+                                TextColor="Black"
+                                FontSize="20"
+                                BackgroundColor="Wheat"/>
+                        </Border>
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Button
+                Grid.Column="0"
+                Text="Back"
+                Clicked="OnBackClicked"
+                HorizontalOptions="Fill" />
+            <Button
+                Grid.Column="1"
+                Text="Visit Subpage"
+                Clicked="OnVisitSubPageClicked"
+                HorizontalOptions="Fill" />
+        </Grid>
+
+    </Grid>
+
+</ContentPage>
